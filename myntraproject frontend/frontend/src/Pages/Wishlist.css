@@ -1,0 +1,141 @@
+
+.wishlist-page {
+  min-height: 70vh;
+  padding: 35px 5%;
+}
+
+.wishlist-page h2 {
+  text-align: center;
+  color: #282c3f;
+  margin-bottom: 30px;
+  font-size: 27px;
+}
+
+.wishlist-heading-icon {
+  color: #ff3f6c;
+  margin-right: 10px;
+}
+
+.wishlist-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 25px;
+}
+
+.wishlist-card {
+  background: #fff;
+  border: 1px solid #eee;
+  border-radius: 8px;
+  overflow: hidden;
+  transition: 0.3s ease;
+}
+
+.wishlist-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.wishlist-image {
+  height: 300px;
+  overflow: hidden;
+}
+
+.wishlist-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.wishlist-card-details {
+  padding: 15px;
+}
+
+.wishlist-card-details h3 {
+  font-size: 17px;
+  color: #282c3f;
+  font-weight: 600;
+}
+
+.wishlist-card-details p {
+  color: #535766;
+}
+
+.wishlist-price {
+  font-size: 17px;
+  font-weight: 700;
+  color: #282c3f !important;
+}
+
+.wishlist-remove {
+  width: 100%;
+  padding: 11px;
+  background: #fff;
+  color: #ff3f6c;
+  border: 1px solid #ff3f6c;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.wishlist-remove:hover {
+  background: #ff3f6c;
+  color: #fff;
+}
+
+.wishlist-remove:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.wishlist-empty {
+  text-align: center;
+  padding: 70px 20px;
+}
+
+.wishlist-empty h3 {
+  margin: 15px 0;
+}
+
+.wishlist-empty p {
+  color: #777;
+}
+
+.empty-heart {
+  font-size: 55px;
+  color: #ff3f6c;
+}
+
+.wishlist-error {
+  text-align: center;
+  color: red;
+  margin: 15px;
+}
+
+@media (max-width: 992px) {
+  .wishlist-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .wishlist-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .wishlist-image {
+    height: 240px;
+  }
+}
+
+@media (max-width: 400px) {
+  .wishlist-page {
+    padding: 20px 10px;
+  }
+
+  .wishlist-grid {
+    gap: 10px;
+  }
+
+  .wishlist-image {
+    height: 190px;
+  }
+}

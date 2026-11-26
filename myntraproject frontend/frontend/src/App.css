@@ -1,0 +1,53 @@
+/* Global styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #ffffff;
+  color: #282c3f;
+}
+
+.page-title {
+  text-align: center;
+  margin: 30px 0;
+  font-weight: bold;
+}
+
+.promo-banner {
+  background-color: #fff0f5;
+  padding: 40px 20px;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.category-menu {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  padding: 20px;
+}
+
+.btn-myntra {
+  background-color: #ff3f6c;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.btn-myntra:hover {
+  background-color: #e8325b;
+}
+
+.myntra-footer {
+  background-color: #f5f5f6;
+  padding: 30px 15px;
+  text-align: center;
+  margin-top: 40px;
+}

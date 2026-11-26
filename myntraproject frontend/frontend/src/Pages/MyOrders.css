@@ -1,0 +1,125 @@
+
+.my-orders-container {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 25px;
+    color: #282c3f;
+}
+
+.my-orders-container h2 {
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.orders-subtitle {
+    color: #777;
+    margin-bottom: 25px;
+}
+
+.order-card {
+    background: #fff;
+    border: 1px solid #e5e5e5;
+    border-radius: 10px;
+    padding: 22px;
+    margin-bottom: 25px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.06);
+}
+
+.order-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 15px;
+    margin-bottom: 15px;
+}
+
+.order-status {
+    background: #e4f8eb;
+    color: #168447;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-weight: 600;
+}
+
+.ordered-products {
+    margin-top: 20px;
+}
+
+.ordered-product {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 15px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.ordered-product img {
+    width: 110px;
+    height: 130px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.ordered-product h4 {
+    font-size: 17px;
+    font-weight: 600;
+}
+
+.ordered-product p {
+    color: #666;
+    margin: 5px 0;
+}
+
+.order-total {
+    text-align: right;
+    font-size: 20px;
+    font-weight: 700;
+    color: #ff3f6c;
+    margin-top: 20px;
+}
+
+.empty-orders {
+    text-align: center;
+    background: #f8f8f8;
+    padding: 50px 20px;
+    border-radius: 10px;
+}
+
+.shop-btn {
+    display: inline-block;
+    background: #ff3f6c;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 5px;
+    text-decoration: none;
+    margin-top: 15px;
+}
+
+.orders-message {
+    text-align: center;
+    margin: 50px;
+}
+
+.orders-error {
+    text-align: center;
+    color: red;
+    margin: 30px;
+}
+
+@media (max-width: 600px) {
+    .order-header {
+        align-items: flex-start;
+        gap: 10px;
+        flex-direction: column;
+    }
+
+    .ordered-product img {
+        width: 80px;
+        height: 100px;
+    }
+
+    .my-orders-container {
+        padding: 12px;
+    }
+}

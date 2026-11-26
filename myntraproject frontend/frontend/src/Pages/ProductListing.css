@@ -1,0 +1,41 @@
+
+.listing-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.listing-header h2 {
+  color: #282c3f;
+}
+
+.listing-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  width: 55%;
+}
+
+.listing-filters input,
+.listing-filters select {
+  flex: 1;
+  min-width: 180px;
+  height: 46px;
+}
+
+.product-listing-page {
+  min-height: 70vh;
+}
+
+@media (max-width: 768px) {
+  .listing-filters {
+    width: 100%;
+  }
+
+  .listing-filters input,
+  .listing-filters select {
+    width: 100%;
+  }
+}

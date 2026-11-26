@@ -1,0 +1,25 @@
+.size-container {
+  margin: 20px 0;
+}
+
+.size-options {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.size-btn {
+  width: 45px;
+  height: 45px;
+  border: 1px solid #ccc;
+  border-radius: 50%;
+  background: white;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.size-btn:hover,
+.size-btn.active {
+  border: 2px solid #ff3f6c;
+  color: #ff3f6c;
+}

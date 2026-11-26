@@ -1,0 +1,270 @@
+/* =====================================
+   MAIN PRODUCT CARD
+===================================== */
+
+.myntra-card {
+  width: 100%;
+  height: 100%;
+  background: #ffffff;
+  border: 1px solid #eeeeee;
+  border-radius: 8px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.myntra-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.12);
+  border-color: #ff3f6c;
+}
+
+/* =====================================
+   PRODUCT IMAGE
+===================================== */
+
+.myntra-image-box {
+  position: relative;
+  width: 100%;
+  height: 380px;
+  overflow: hidden;
+  background: #f5f5f5;
+}
+
+.myntra-product-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.5s ease;
+}
+
+.myntra-card:hover .myntra-product-image {
+  transform: scale(1.05);
+}
+
+/* =====================================
+   WISHLIST HEART
+===================================== */
+
+.myntra-heart {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  z-index: 5;
+
+  width: 40px;
+  height: 40px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #ffffff;
+  color: #535766;
+
+  border: 1px solid #eeeeee;
+  border-radius: 50%;
+
+  font-size: 20px;
+  cursor: pointer;
+
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-8px);
+
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+
+  transition: all 0.3s ease;
+}
+
+/* SHOW HEART WHEN PRODUCT HOVERED */
+
+.myntra-card:hover .myntra-heart {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+
+  background: #fff0f3;
+  color: #ff3f6c;
+  border-color: #ff3f6c;
+}
+
+/* FILLED HEART */
+
+.myntra-heart.wishlisted {
+  opacity: 1;
+  visibility: visible;
+  color: #ff3f6c;
+  transform: translateY(0);
+}
+
+.myntra-card:hover .myntra-heart.wishlisted {
+  background: #ff3f6c;
+  color: #ffffff;
+}
+
+/* HEART HOVER */
+
+.myntra-heart:hover {
+  background: #ff3f6c !important;
+  color: #ffffff !important;
+  transform: scale(1.12);
+}
+
+.myntra-heart:disabled {
+  cursor: not-allowed;
+}
+
+/* =====================================
+   ADD TO BAG BUTTON
+===================================== */
+
+.myntra-bag-button {
+  position: absolute;
+  bottom: 12px;
+  left: 5%;
+  z-index: 5;
+
+  width: 90%;
+  padding: 13px;
+
+  background: #ffffff;
+  color: #282c3f;
+
+  border: 1px solid #dddddd;
+  border-radius: 5px;
+
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+
+  cursor: pointer;
+
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(10px);
+
+  transition: all 0.3s ease;
+}
+
+/* SHOW PINK BUTTON ON PRODUCT HOVER */
+
+.myntra-card:hover .myntra-bag-button {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+
+  background: #ff3f6c;
+  color: #ffffff;
+  border-color: #ff3f6c;
+}
+
+/* BUTTON HOVER */
+
+.myntra-bag-button:hover {
+  background: #e62955 !important;
+  border-color: #e62955 !important;
+  color: #ffffff !important;
+}
+
+/* =====================================
+   PRODUCT INFORMATION
+===================================== */
+
+.myntra-product-info {
+  padding: 14px 12px 16px;
+  background: #ffffff;
+}
+
+.myntra-product-info h4 {
+  margin: 0 0 7px;
+
+  color: #282c3f;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.myntra-product-info p {
+  margin: 0 0 9px;
+
+  color: #777777;
+  font-size: 14px;
+  font-weight: 400;
+}
+
+.myntra-price {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+
+  color: #282c3f;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+/* =====================================
+   TABLET RESPONSIVE
+===================================== */
+
+@media (max-width: 768px) {
+  .myntra-image-box {
+    height: 270px;
+  }
+
+  .myntra-heart {
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+  }
+
+  .myntra-bag-button {
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+
+    background: #ff3f6c;
+    color: #ffffff;
+    border-color: #ff3f6c;
+
+    padding: 10px;
+    font-size: 12px;
+  }
+}
+
+/* =====================================
+   MOBILE RESPONSIVE
+===================================== */
+
+@media (max-width: 480px) {
+  .myntra-image-box {
+    height: 210px;
+  }
+
+  .myntra-product-info {
+    padding: 10px 8px;
+  }
+
+  .myntra-product-info h4 {
+    font-size: 13px;
+  }
+
+  .myntra-product-info p {
+    font-size: 11px;
+  }
+
+  .myntra-price {
+    font-size: 13px;
+  }
+
+  .myntra-heart {
+    width: 33px;
+    height: 33px;
+    font-size: 16px;
+  }
+
+  .myntra-bag-button {
+    font-size: 11px;
+    padding: 8px;
+  }
+}
